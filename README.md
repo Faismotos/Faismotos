@@ -5,6 +5,8 @@
 
 - 💼 **Trabalhando em:**  Estudos
 
+- **Portifólio:** https://portifolio-facimoto.netlify.app/
+
 
 ## 🚀 Minhas Tecnologias
 
